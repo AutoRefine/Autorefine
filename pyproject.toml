@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autorefine"
+version = "0.2.0"
+description = "Compile and evaluate reusable agent artifacts in controlled experiments."
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "AutoRefine contributors" }]
+dependencies = []
+
+[project.optional-dependencies]
+model = [
+  "openai>=1.0",
+]
+dev = [
+  "ruff>=0.6",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
