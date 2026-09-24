@@ -58,11 +58,11 @@ AutoRefine is evaluated across embodied interaction, scientific reasoning, const
 
 | Benchmark | AutoRefine result | Key observation |
 |---|---:|---|
-| ALFWorld | **100.0%** success | 20.47% fewer environment steps with a frozen repository |
-| ScienceWorld | **70.4%** Pass@1 | Best measured Pass@1 among the compared methods |
-| TravelPlanner | **80.56%** all-constraint pass | A 31.56-point gain over the strongest compared baseline |
-| SkillCraft | **100.0%** success | Perfect success with 2.4 mean assistant-message turns |
-| SpreadsheetBench | **73.57%** hard accuracy | Validation-gated admission improves accuracy from 67.50% |
+| ALFWorld | **100.0%** success (134/134) | Highest measured success among the compared methods |
+| ScienceWorld | **80.6%** success (116/144) | 0.7 points above the strongest compared baseline |
+| TravelPlanner | **80.56%** success (145/180) | 30.6-point gain over the strongest compared baseline (50.0%) |
+| SkillCraft | **100.0%** success (36/36) | Ties the best result, with 2.4 mean top-level turns |
+| SpreadsheetBench | **73.57%** success (206/280) | 6.07-point gain over the strongest compared baseline (67.50%) |
 
 ### TravelPlanner ablations
 
@@ -70,7 +70,7 @@ The typed repository is complementary rather than interchangeable:
 
 - removing **Skills** reduces pass rate by **20.00 percentage points**;
 - removing **Subagents** reduces pass rate by **8.33 points**;
-- removing all artifacts reduces pass rate from **80.56% to 34.30%**;
+- removing all artifacts reduces pass rate from **80.56% to 34.44%**;
 - removing the replay gate reduces pass rate by **16.11 points**;
 - removing boundary-closure checking reduces pass rate by **15.00 points**.
 
